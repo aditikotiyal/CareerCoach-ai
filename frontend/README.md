@@ -1,5 +1,6 @@
 Smart Career Coach-Frontend
 This is developed using React.js and Tailwind CSS.
+
 Features:
 1)Home Page
 2)Dashboard
