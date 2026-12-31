@@ -8,3 +8,10 @@ body,
   margin: 0;
   padding: 0;
 }
+html{
+  scroll-behaviour: smooth;
+}
+body{
+  margin: 0;
+  min-width: 320px;
+}
